@@ -1,0 +1,6 @@
+streamlit
+pandas
+matplotlib
+pydeck
+openpyxl
+streamlit-option-menu
